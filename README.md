@@ -1,0 +1,2 @@
+# SWMacros
+Solidworks macros
